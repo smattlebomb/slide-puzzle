@@ -1,5 +1,5 @@
 /* Slide Puzzle service worker — offline play */
-const CACHE = 'slide-puzzle-v1';
+const CACHE = 'slide-puzzle-v2';
 const ASSETS = [
   './',
   './index.html',
